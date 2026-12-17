@@ -169,17 +169,6 @@ A platform for experimenting with large language model evaluation workflows usin
 
 🔗 [View Repository](https://github.com/NRachana015/llm-evalhub)
 
-### 📚 4. ML Learning Journey
-
-A repository documenting my ongoing Machine Learning learning and practice.
-
-- Exploring machine learning concepts.
-- Practising algorithms and implementation.
-- Organizing experiments and learning progress.
-
-**Tech stack:** Python · Machine Learning · Data Analysis
-
-🔗 [View Repository](https://github.com/NRachana015/ml-learning-journey)
 
 ---
 
